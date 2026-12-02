@@ -24,9 +24,9 @@
                 <!-- Thông tin sinh viên (sửa lại cho đúng thông tin của bạn) -->
                 <div class="col-md-4 mb-3">
                     <h6 class="fw-bold">Thông tin sinh viên</h6>
-                    <p class="small mb-2">Họ tên: Nguyễn Văn A</p>
-                    <p class="small mb-2">MSSV: 22123456</p>
-                    <p class="small mb-0">Email: nguyenvana@example.com</p>
+                    <p class="small mb-2">Họ tên: Trần Trương Minh Hòa</p>
+                    <p class="small mb-2">MSSV: 2125110110</p>
+                    <p class="small mb-0">Email: trantruongminhhoa@fake.com</p>
                 </div>
             </div>
 
