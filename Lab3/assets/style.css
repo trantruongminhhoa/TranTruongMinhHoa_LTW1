@@ -1,0 +1,17 @@
+/* Navbar cuộn ngang (thêm vào assets/style.css) */
+.nav-scroll {
+    min-width: 0;              /* cho phép co lại trong flex container */
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;     /* Firefox: ẩn thanh cuộn */
+    margin-left: .5rem;
+}
+.nav-scroll::-webkit-scrollbar {
+    display: none;             /* Chrome/Edge/Safari: ẩn thanh cuộn */
+}
+.nav-scroll .nav-link {
+    padding-left: .6rem;
+    padding-right: .6rem;
+}
